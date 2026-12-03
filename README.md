@@ -1,5 +1,5 @@
 # Vend&Fest
-
+***
 ## Descripció del projecte
 Vend&Fest és una plataforma integral destinada a centralitzar l'organització, promoció i gestió d'esdeveniments. Permet als organitzadors contactar amb proveïdors, promocionar esdeveniments i vendre entrades, mentre que els usuaris poden descobrir activitats i comprar o revendre entrades.
 
